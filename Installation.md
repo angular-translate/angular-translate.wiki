@@ -15,7 +15,7 @@ Please install the following tools:
 You can install a <code>ngTranslate</code> package very easily using Bower. After
 installing Bower on your machine, simply run:
 ````
-$ bower install angular-translate
+$ bower install PascalPrecht/bower-angular-translate
 ````
 This will install a package in your configured components folder. You can watch the
 bower package repository [here](https://github.com/PascalPrecht/bower-angular-translate).
