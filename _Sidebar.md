@@ -23,6 +23,6 @@
   * [[Let your app remenber the language|Multi-Language#let-your-app-remember-the-language]]
 
 **Misc**
-* [Demos](#demos)
-* [Contributing](#contributing)
-* [Similar Projects](#similar-projects)
+* [[Demos]]
+* [[Contributing]]
+* [[Similar Projects|Similar-Projects]]
