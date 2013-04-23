@@ -8,10 +8,10 @@
   * [[Building from source|Installation#building-from-source]]
 
 **Getting started**
-  * [Configuring $translateProvider](#configuring-translateprovider)
-  * [Using $translate service](#using-translate-service)
-  * [Using translate filter](#using-translate-filter)
-  * [Using translate directive](#using-translate-directive)
+  * [[Configuring $translateProvider|Getting-Started#configuring-translateprovider]]
+  * [[Using $translate service|Getting-Started#using-translate-service]]
+  * [[Using translate filter|Getting-Started#using-translate-filter]]
+  * [[Using translate directive|Getting-Started#using-translate-directive]]
 
 **Dynamize your translations**
   * [Passing values through $translate service](#passing-values-through-translate-service)
