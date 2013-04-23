@@ -1,5 +1,4 @@
 **Installation**
-
   * [Installing dependencies](#installing-dependencies)
   * [Installing via Bower](#installing-via-bower)
   * [Installing with Git](#installing-with-git)
