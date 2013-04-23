@@ -19,8 +19,8 @@
 **Multi-language**
   * [Teaching $translateProvider more languages](#teaching-translateprovider-more-languages)
   * [Let your app remenber the languages](#let-your-app-remember-the-languages)
-**Misc**
 
+**Misc**
 * [Demos](#demos)
 * [Contributing](#contributing)
 * [Similar Projects](#similar-projects)
