@@ -1,7 +1,7 @@
 **[[Home]]**
 
 **Installation**
-  * [Installing dependencies](Installation#installing-dependencies)
+  * [Installing dependencies](wiki/Installation#installing-dependencies)
   * [Installing via Bower](#installing-via-bower)
   * [Installing with Git](#installing-with-git)
   * [Running provided unit tests](#running-provided-unit-tests)
