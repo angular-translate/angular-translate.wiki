@@ -2,10 +2,10 @@
 
 **Installation**
   * [[Installing dependencies|Installation#installing-dependencies]]
-  * [Installing via Bower](Installation#installing-via-bower)
-  * [Installing with Git](Installation#installing-with-git)
-  * [Running provided unit tests](Installation#running-provided-unit-tests)
-  * [Building from source](Installation#building-from-source)
+  * [[Installing via Bower|Installation#installing-via-bower]]
+  * [[Installing with Git|Installation#installing-with-git]]
+  * [[Running provided unit tests|Installation#running-provided-unit-tests]]
+  * [[Building from source|Installation#building-from-source]]
 
 **Getting started**
   * [Configuring $translateProvider](#configuring-translateprovider)
