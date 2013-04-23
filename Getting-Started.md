@@ -30,6 +30,8 @@ You can register a translation table just by passing an object hash where a key
 represents a translation id and a value the concrete translation. In the example above
 there are two registered translations, <code>HEADLINE_TEXT</code> and <code>SOME_TEXT</code>.
 
+**[&rarr; View Plunker](http://plnkr.co/edit/sl6OeNp231cNs5X9lTkb)**
+
 ### Using $translate service
 
 <code>ngTranslate</code> provides many several ways to translate certain contents of
@@ -40,7 +42,7 @@ it's possible.
 
 Simply inject <code>$translate</code> service as you would do with others.
 
-```
+```js
 angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($translate, $scope) {
 
   $scope.translatedText = $translate('HEADLINE_TEXT');
@@ -50,6 +52,8 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
 This services in actually been used module-wide in <code>ngTranslate</code> to
 translate translation id's. If you want to know, which behavior you can expect from
 <code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L40-L60).
+
+**[&rarr; View Plunker](http://plnkr.co/edit/EJ8VHPSibKQH2DBS9MMN)**
 
 ### Using translate filter
 
@@ -65,6 +69,8 @@ You make use of <code>translateFilter</code> as follows:
 ```
 Pretty easy ha? And again, there is a [testsuite](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L310-L326) 
 which shows you how <code>translateFilter</code> behaves in certain cases.
+
+**[&rarr; View Plunker](http://plnkr.co/edit/9l6OS0JprcznQviuq4rM)**
 
 ### Using translate directive
 
@@ -85,3 +91,5 @@ You can also pass translation id's as attribute values:
 <p translate="SOME_TEXT"></p>
 ```
 And there is [so much more possible](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L450-L831)!
+
+**[&rarr; View Plunker](http://plnkr.co/edit/pjygqktiR5ZrcBTZmGy6)**
