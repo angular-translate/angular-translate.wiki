@@ -20,7 +20,7 @@
 
 **Multi-language**
   * [[Teaching $translateProvider more languages|Multi-Language#teaching-translateprovider-more-languages]]
-  * [[Let your app remenber the languages|Multi-Language#let-your-app-remember-the-languages]]
+  * [[Let your app remenber the language|Multi-Language#let-your-app-remember-the-language]]
 
 **Misc**
 * [Demos](#demos)
