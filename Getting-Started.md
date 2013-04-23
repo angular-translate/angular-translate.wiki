@@ -1,0 +1,87 @@
+To get started, simply inject <code>ngTranslate</code> as dependency into your module.
+This gives you access to all components <code>ngTranslate</code> comes with.
+````
+var app = angular.module('myApp', ['ngTranslate']);
+````
+
+### Configuring $translateProvider
+
+<code>ngTranslate</code> comes with a <code>$translateProvider</code> you can use to 
+configure the i18n handling in your app at <code>config()</code> phrase. 
+<code>$translateProvider</code> is used to teach your app different languages and e.g.
+tell your app which language to use etc.
+
+Teaching your app a language with <code>$translateProvider</code> is pretty easy.
+Just inject it in your module configuration and make use of the <code>translations()</code>
+method.
+
+````
+angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($translateProvider) {
+
+  // register translation table
+  $translateProvider.translations({
+    'HEADLINE_TEXT':'Hey Guys, this is a headline!',
+    'SOME_TEXT': 'A text anywhere in the app.'
+  });
+
+}]);
+````
+You can register a translation table just by passing an object hash where a key
+represents a translation id and a value the concrete translation. In the example above
+there are two registered translations, <code>HEADLINE_TEXT</code> and <code>SOME_TEXT</code>.
+
+### Using $translate service
+
+<code>ngTranslate</code> provides many several ways to translate certain contents of
+your app. One way is to use the provided <code>$translate</code> service directly.
+You actually wouldn't use this approach, because you don't want to bind your apps
+controllers and services to hard to your translated content. But just to show that
+it's possible.
+
+Simply inject <code>$translate</code> service as you would do with others.
+
+````
+angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($translate, $scope) {
+
+  $scope.translatedText = $translate('HEADLINE_TEXT');
+
+}]);
+````
+This services in actually been used module-wide in <code>ngTranslate</code> to
+translate translation id's. If you want to know, which behavior you can expect from
+<code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L40-L60).
+
+### Using translate filter
+
+Most of the time you want to translate contents at view layer, since this is the place
+where your contents are. This decouples the translate logic from your controllers and
+services. <code>ngTranslate</code> comes with a **filter** and a **directive** to
+translate your contents.
+
+You make use of <code>translateFilter</code> as follows:
+````
+<h1>{{'HEADLINE_TEXT' | translate}}</h1>
+<p>{{'SOME_TEXT' | translate}}</p>
+````
+Pretty easy ha? And again, there is a [testsuite](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L310-L326) 
+which shows you how <code>translateFilter</code> behaves in certain cases.
+
+### Using translate directive
+
+Using <code>translateFilter</code> is great, but using <code>translateDirective</code> is better.
+It turned out that having to many filters in a view, sets up to many watch expressions,
+which is why <code>ngTranslate</code> also provides a directive to translate your 
+contents in view layer.
+
+You can use <code>translateDirective</code> in many different ways, here is one possible
+way:
+````
+<h1 translate>HEADLINE_TEXT</h1>
+<p translate>SOME_TEXT</p>
+````
+You can also pass translation id's as attribute values:
+````
+<h1 translate="HEADLINE_TEXT"></h1>
+<p translate="SOME_TEXT"></p>
+````
+And there is [so much more possible](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L450-L831)!
