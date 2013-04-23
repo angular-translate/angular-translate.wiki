@@ -1,4 +1,4 @@
-# [[Home]]
+### [[Home]]
 
 **Installation**
   * [[Installing dependencies|Installation#installing-dependencies]]
