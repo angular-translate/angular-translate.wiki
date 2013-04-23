@@ -1,1 +1,1 @@
-<center>Made with <3 by [Pascal Precht](http://github.com/PascalPrecht)</center>
+<center><strong>Made with &lt;3 by [Pascal Precht](http://github.com/PascalPrecht)</strong></center>
