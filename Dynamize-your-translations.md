@@ -8,7 +8,7 @@ Well, <code>ngTranslate</code> got you covered. First, you have to teach your tr
 dynamic values. This is fairly simple. Just use string interpolation directive on the
 place where you want to have a dynamic value to be passed in.
 
-````
+```js
 angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($translateProvider) {
 
   $translateProvider.translations({
@@ -16,9 +16,11 @@ angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($trans
   });
 
 }]);
-````
+```
 
 Now use the provided ways to pass values into translations.
+
+**[&rarr; View Plunker](http://plnkr.co/edit/3v4i2B9pBF1uXP5LEt4x)**
 
 ### Passing values through $translate service
 
@@ -27,15 +29,17 @@ object hash, where a key maps to the interpolation identifier in your translatio
 
 E.g. to pass a value into the above registered translation, all you have to do is
 somehting like this:
-````
+```js
 angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($translate, $scope) {
 
   $scope.translatedText = $translate('ANOTHER_TEXT', { value: 10 });
   // would result in 'I had 10 beers.'
 
 }]);
-````
+```
 And as you might guessed, there are [plenty cases to test](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L86-L142).
+
+**[&rarr; View Plunker](http://plnkr.co/edit/jub36UZQUa4gvNXWBRcy)**
 
 ### Parametrizing the translate filter
 
@@ -52,9 +56,11 @@ and afterwards interpolated by <code>$translate</code> service. To get the same 
 as in [Passing values through $translate service(#passing-values-through-translate-service),
 you have to do the following:
 
-````
-<p>{{ ANOTHER_TEXT | translate:'{ value: 10 }' }}</p>
-````
+```html
+<p>{{ 'ANOTHER_TEXT' | translate:'{ value: 10 }' }}</p>
+```
+**[&rarr; View Plunker](http://plnkr.co/edit/LAM2JsKTC5kKO6MDUWph)**
+
 Not that hard right? But what if the value '10' isn't actually fix and also has to be
 interpolated before getting passed?
 
@@ -62,20 +68,22 @@ The only way to get this done is to pass a scope object as angular expression th
 the filter. Which also means, you have to bind your dynamic values for the translations
 in the controller which exposes the values on the scope.
 
-````
+```js
 angular.module('myApp').controller('Ctrl', ['$scope', function ($scope) {
 
   $scope.translationData = {
-    value: 10;
+    value: 10
   };
 }]);
-````
+```
 
 And then pass it as expression through the filter
 
-````
-<p>{{ ANOTHER_TEXT | translate:translationData }}</p>
-````
+```html
+<p>{{ 'ANOTHER_TEXT' | translate:translationData }}</p>
+```
+
+**[&rarr; View Plunker](http://plnkr.co/edit/sQgn3xvw12l5EF3WmKqy)**
 
 [Read the testsuite](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L373-L448) for more special cases.
 
@@ -86,10 +94,12 @@ is to combine the directive with a <code>values</code> attribute. The <code>valu
 attribute expects the same kind of values as the filter. A object literal as string,
 or a interpolation directive.
 
-````
+```html
 <p translate="ANOTHER_TEXT" values="{ value: 10}"></p>
 // or
 <p translate="ANOTHER_TEXT" values="{{translationData}}"></p>
-````
+```html
 This, of course, works with all kind of ways you can use the directive. Check out
 the [tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L714-L830) for more information.
+
+**[&rarr; View Plunker](http://plnkr.co/edit/NwbrAaeFwMfnlSpwX9rV)**
