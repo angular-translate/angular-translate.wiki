@@ -1,5 +1,3 @@
-## Dynamize your translations
-
 Okay so far so good. Using <code>$translate</code>, <code>translateFilter</code> and
 <code>translateDirective</code> is pretty neat! But what if your translations need
 dynamic data? Say you want to display a notification message with a text like
