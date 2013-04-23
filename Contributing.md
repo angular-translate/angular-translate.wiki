@@ -1,0 +1,1 @@
+Wanna help out? Please checkout the [Contributing Guide](https://github.com/PascalPrecht/ng-translate/blob/master/CONTRIBUTING.md)!
