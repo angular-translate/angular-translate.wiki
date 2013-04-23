@@ -14,13 +14,13 @@
   * [[Using translate directive|Getting-Started#using-translate-directive]]
 
 **Dynamize your translations**
-  * [Passing values through $translate service](#passing-values-through-translate-service)
-  * [Parametrizing the translate filter](#parametrizing-the-translate-filter)
-  * [Using translate directives 'values' attribute](#using-translate-directives-values-attribute)
+  * [[Passing values through $translate service|Dynamize-your-translations#passing-values-through-translate-service]]
+  * [[Parametrizing the translate filter|Dynamize-your-translations#parametrizing-the-translate-filter]]
+  * [[Using translate directives 'values' attribute|Dynamize-your-translations#using-translate-directives-values-attribute]]
 
 **Multi-language**
-  * [Teaching $translateProvider more languages](#teaching-translateprovider-more-languages)
-  * [Let your app remenber the languages](#let-your-app-remember-the-languages)
+  * [[Teaching $translateProvider more languages|Mult-Language#teaching-translateprovider-more-languages]]
+  * [[Let your app remenber the languages|Mulit-Language#let-your-app-remember-the-languages]]
 
 **Misc**
 * [Demos](#demos)
