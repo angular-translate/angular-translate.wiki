@@ -1,8 +1,8 @@
 To get started, simply inject <code>ngTranslate</code> as dependency into your module.
 This gives you access to all components <code>ngTranslate</code> comes with.
-````
+```js
 var app = angular.module('myApp', ['ngTranslate']);
-````
+```
 
 ### Configuring $translateProvider
 
@@ -15,7 +15,7 @@ Teaching your app a language with <code>$translateProvider</code> is pretty easy
 Just inject it in your module configuration and make use of the <code>translations()</code>
 method.
 
-````
+```js
 angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($translateProvider) {
 
   // register translation table
@@ -25,7 +25,7 @@ angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($trans
   });
 
 }]);
-````
+```
 You can register a translation table just by passing an object hash where a key
 represents a translation id and a value the concrete translation. In the example above
 there are two registered translations, <code>HEADLINE_TEXT</code> and <code>SOME_TEXT</code>.
@@ -40,13 +40,13 @@ it's possible.
 
 Simply inject <code>$translate</code> service as you would do with others.
 
-````
+```
 angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($translate, $scope) {
 
   $scope.translatedText = $translate('HEADLINE_TEXT');
 
 }]);
-````
+```
 This services in actually been used module-wide in <code>ngTranslate</code> to
 translate translation id's. If you want to know, which behavior you can expect from
 <code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L40-L60).
@@ -59,10 +59,10 @@ services. <code>ngTranslate</code> comes with a **filter** and a **directive** t
 translate your contents.
 
 You make use of <code>translateFilter</code> as follows:
-````
+```html
 <h1>{{'HEADLINE_TEXT' | translate}}</h1>
 <p>{{'SOME_TEXT' | translate}}</p>
-````
+```
 Pretty easy ha? And again, there is a [testsuite](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L310-L326) 
 which shows you how <code>translateFilter</code> behaves in certain cases.
 
@@ -75,13 +75,13 @@ contents in view layer.
 
 You can use <code>translateDirective</code> in many different ways, here is one possible
 way:
-````
+```html
 <h1 translate>HEADLINE_TEXT</h1>
 <p translate>SOME_TEXT</p>
-````
+```
 You can also pass translation id's as attribute values:
-````
+```html
 <h1 translate="HEADLINE_TEXT"></h1>
 <p translate="SOME_TEXT"></p>
-````
+```
 And there is [so much more possible](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L450-L831)!
