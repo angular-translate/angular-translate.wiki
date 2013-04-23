@@ -1,4 +1,4 @@
-**[Installation](#installation)**
+**Installation**
 
   * [Installing dependencies](#installing-dependencies)
   * [Installing via Bower](#installing-via-bower)
