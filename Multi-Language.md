@@ -51,7 +51,7 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
 
 }]);
 ````
-
+**[&rarr; View Plunker](http://plnkr.co/edit/ROggvsXHV21TBSwNPqjE)**
 ### Let your app remember the language
 
 You maybe want your app to remember the choosed language over cross http requests.
