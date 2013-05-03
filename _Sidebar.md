@@ -22,6 +22,9 @@
   * [[Teaching $translateProvider more languages|Multi-Language#teaching-translateprovider-more-languages]]
   * [[Let your app remenber the language|Multi-Language#let-your-app-remember-the-language]]
 
+**Asynchronous loading**
+  * [[Registering asynchronous loaders|Asynchronous-loading#registering-asynchronous-loaders]]
+
 **Misc**
 * [[Demos]]
 * [[Contributing]]
