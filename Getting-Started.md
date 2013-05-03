@@ -70,7 +70,7 @@ You make use of <code>translateFilter</code> as follows:
 Pretty easy ha? And again, there is a [testsuite](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L310-L326) 
 which shows you how <code>translateFilter</code> behaves in certain cases.
 
-**[&rarr; View Plunker](http://plnkr.co/edit/9l6OS0JprcznQviuq4rM)**
+**[&rarr; View Plunker](http://plnkr.co/edit/UUEmtf)**
 
 ### Using translate directive
 
@@ -92,4 +92,4 @@ You can also pass translation id's as attribute values:
 ```
 And there is [so much more possible](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L450-L831)!
 
-**[&rarr; View Plunker](http://plnkr.co/edit/pjygqktiR5ZrcBTZmGy6)**
+**[&rarr; View Plunker](http://plnkr.co/edit/6of2GK)**
