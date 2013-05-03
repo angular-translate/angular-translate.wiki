@@ -24,6 +24,7 @@
 
 **Asynchronous loading**
   * [[Registering asynchronous loaders|Asynchronous-loading#registering-asynchronous-loaders]]
+  * [[Loading asynchronously without autoload|Asynchronous-loading#loading-asynchronously-without-autoload]]
 
 **Misc**
 * [[Demos]]
