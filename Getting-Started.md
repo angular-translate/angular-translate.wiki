@@ -30,7 +30,7 @@ You can register a translation table just by passing an object hash where a key
 represents a translation id and a value the concrete translation. In the example above
 there are two registered translations, <code>HEADLINE_TEXT</code> and <code>SOME_TEXT</code>.
 
-**[&rarr; View Plunker](http://plnkr.co/edit/sl6OeNp231cNs5X9lTkb)**
+**[&rarr; View Plunker](http://plnkr.co/edit/xk1ya8)**
 
 ### Using $translate service
 
