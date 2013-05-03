@@ -36,6 +36,8 @@ This will load `locale-en_US.json`. And again, since there isn't any translation
 
 To lazy load another translation file at runtime, simply invoke `$translate.uses()` with a specific language key.
 
+**[&rarr; View Plunker](http://plnkr.co/edit/ncwbEdMn5A1CL5rur690)**
+
 #### Register loader function
 If non of the above possibilities fit to your needs, you can register an asynchronous loader as a factory function. The factory function uses the Angular style annotation for dependency injection. Which means, you can either just pass a function with its dependencies, or an annotated array where the last value represents the actual factory function.
 
@@ -61,6 +63,8 @@ $translateProvider.registerLoader(function ($http, $q) {
 
 You also have to make sure, that your loader function returns a promise. It should either gets resolved with your translation data, or rejected with the language key.
 
+**[&rarr; View Plunker](http://plnkr.co/edit/D80HkGelcSmht1B0FIrl)**
+
 ### Loading asynchronously without autoload
 And of course, you're able to combine the registration of asynchronous loaders with simply registering translations. Let's say you have an app, where one language is already available and others should be loaded lazy, once they're needed. Simply register your translation, your asynchronous loader and tell **ngTranslate** which language to use:
 
@@ -80,3 +84,5 @@ $translateProvider.uses('de_DE');
 Now **ngTranslate** notices that there is an existing translation table for 'de_DE'. It doesn't have to load any other localization file until somebody says so.
 
 You can combine `translations()` with `registerLoader()` with all possible signatures.
+
+**[&rarr; View Plunker](http://plnkr.co/edit/e8ovYVXcGIgzSNZIW5x8)**
