@@ -5,3 +5,5 @@
 * [Step 5: Dynamic values with translate directive](http://jsfiddle.net/PascalPrecht/eUGWJ/6/)
 * [Step 6: Switch Language at runtime](http://jsfiddle.net/PascalPrecht/eUGWJ/7/)
 * [Step 7: Using $translateProvider.rememberLanguage()](http://jsfiddle.net/PascalPrecht/eUGWJ/10/)
+
+* [Plunkers](http://plnkr.co/users/PascalPrecht) - Requires Github Authorization
