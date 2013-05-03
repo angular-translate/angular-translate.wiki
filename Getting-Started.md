@@ -53,7 +53,7 @@ This services in actually been used module-wide in <code>ngTranslate</code> to
 translate translation id's. If you want to know, which behavior you can expect from
 <code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L40-L60).
 
-**[&rarr; View Plunker](http://plnkr.co/edit/EJ8VHPSibKQH2DBS9MMN)**
+**[&rarr; View Plunker](http://plnkr.co/edit/D68BxJ)**
 
 ### Using translate filter
 
