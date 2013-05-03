@@ -20,7 +20,7 @@ angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($trans
 
 Now use the provided ways to pass values into translations.
 
-**[&rarr; View Plunker](http://plnkr.co/edit/3v4i2B9pBF1uXP5LEt4x)**
+**[&rarr; View Plunker](http://plnkr.co/edit/yOnxJs)**
 
 ### Passing values through $translate service
 
@@ -39,7 +39,7 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
 ```
 And as you might guessed, there are [plenty cases to test](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L86-L142).
 
-**[&rarr; View Plunker](http://plnkr.co/edit/jub36UZQUa4gvNXWBRcy)**
+**[&rarr; View Plunker](http://plnkr.co/edit/RpRcP3)**
 
 ### Parametrizing the translate filter
 
@@ -59,7 +59,7 @@ you have to do the following:
 ```html
 <p>{{ 'ANOTHER_TEXT' | translate:'{ value: 10 }' }}</p>
 ```
-**[&rarr; View Plunker](http://plnkr.co/edit/LAM2JsKTC5kKO6MDUWph)**
+**[&rarr; View Plunker](http://plnkr.co/edit/qDrvEP)**
 
 Not that hard right? But what if the value '10' isn't actually fix and also has to be
 interpolated before getting passed?
@@ -83,7 +83,7 @@ And then pass it as expression through the filter
 <p>{{ 'ANOTHER_TEXT' | translate:translationData }}</p>
 ```
 
-**[&rarr; View Plunker](http://plnkr.co/edit/sQgn3xvw12l5EF3WmKqy)**
+**[&rarr; View Plunker](http://plnkr.co/edit/PB6Dwi)**
 
 [Read the testsuite](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L373-L448) for more special cases.
 
@@ -102,4 +102,4 @@ or a interpolation directive.
 This, of course, works with all kind of ways you can use the directive. Check out
 the [tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L714-L830) for more information.
 
-**[&rarr; View Plunker](http://plnkr.co/edit/NwbrAaeFwMfnlSpwX9rV)**
+**[&rarr; View Plunker](http://plnkr.co/edit/Um6c0E)**
