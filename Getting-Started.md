@@ -7,7 +7,7 @@ var app = angular.module('myApp', ['ngTranslate']);
 ### Configuring $translateProvider
 
 <code>ngTranslate</code> comes with a <code>$translateProvider</code> you can use to 
-configure the i18n handling in your app at <code>config()</code> phrase. 
+configure the i18n handling in your app at <code>config()</code> phase. 
 <code>$translateProvider</code> is used to teach your app different languages and e.g.
 tell your app which language to use etc.
 
@@ -34,13 +34,13 @@ there are two registered translations, <code>HEADLINE_TEXT</code> and <code>SOME
 
 ### Using $translate service
 
-<code>ngTranslate</code> provides many several ways to translate certain contents of
+<code>ngTranslate</code> provides several ways to translate certain contents of
 your app. One way is to use the provided <code>$translate</code> service directly.
 You actually wouldn't use this approach, because you don't want to bind your apps
-controllers and services to hard to your translated content. But just to show that
+controllers and services too hard to your translated content. But just to show that
 it's possible.
 
-Simply inject <code>$translate</code> service as you would do with others.
+Simply inject the <code>$translate</code> service as you would do with others.
 
 ```js
 angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($translate, $scope) {
@@ -49,8 +49,8 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
 
 }]);
 ```
-This services in actually been used module-wide in <code>ngTranslate</code> to
-translate translation id's. If you want to know, which behavior you can expect from
+This service in actually beeing used module-wide in <code>ngTranslate</code> to
+translate translation id's. If you want to know what behavior you can expect from
 <code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L40-L60).
 
 **[&rarr; View Plunker](http://plnkr.co/edit/D68BxJ)**
@@ -75,7 +75,7 @@ which shows you how <code>translateFilter</code> behaves in certain cases.
 ### Using translate directive
 
 Using <code>translateFilter</code> is great, but using <code>translateDirective</code> is better.
-It turned out that having to many filters in a view, sets up to many watch expressions,
+It turned out that having too many filters in a view sets up too many watch expressions,
 which is why <code>ngTranslate</code> also provides a directive to translate your 
 contents in view layer.
 
