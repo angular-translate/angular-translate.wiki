@@ -21,7 +21,7 @@ angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($trans
 ````
 
 Since you've now registered more then one translation table, <code>ngTranslate</code>
-has to know which one to use. This is where <code>uses(langKey)</code> comes in.
+has to know which one to use. This is where <code>preferredLanguage(langKey)</code> comes in.
 
 ````
 angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($translateProvider) {
@@ -34,11 +34,11 @@ angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($trans
     'GREETING': 'Hello World!'
   });
   // which language to use?
-  $translateProvider.uses('de_DE');
+  $translateProvider.preferredLanguage('de_DE');
 }]);
 ````
 
-To switch the language at runtime, <code>$translate</code> service has also a method
+To switch the language at runtime, <code>$translate</code> service has a method
 <code>uses()</code> to set the language. So, saying we have a <code>ng-click</code>
 event, which calls a function on our current scope, it could look like this:
 
