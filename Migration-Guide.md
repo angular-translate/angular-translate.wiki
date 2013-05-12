@@ -7,4 +7,4 @@
 * `useCookieStorage()`
 * `useStorage()`
 
-They'll take care of the rest. More information
+They'll take care of the rest. [[More information|Multi-Language#let-your-app-remember-the-language]]
