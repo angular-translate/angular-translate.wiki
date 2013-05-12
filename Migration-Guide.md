@@ -8,3 +8,7 @@
 * `useStorage()`
 
 They'll take care of the rest. [[More information|Multi-Language#let-your-app-remember-the-language]]
+
+#### Use $translateProvider#preferredLanguage() instead of $translateProvider#uses()
+
+See [[#29|https://github.com/PascalPrecht/ng-translate/pull/29]]
