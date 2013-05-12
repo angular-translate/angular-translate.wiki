@@ -7,7 +7,7 @@ Okay, different translations for different languages is pretty cool. But it's ev
 This is possibly the simplest way of loading translation data asynchronously. All you have to do, is to register a valid endpoint which later gets requested by **ngTranslate**. Here's an example:
 ```js
 $translateProvider.registerLoader('foo/bar.json');
-$translateProvider.uses('en_US');
+$translateProvider.preferredLanguage('en_US');
 ```
 So, what happens here? **ngTranslate** transforms the registered loader (which is actually just a string), to a real loader function which can be invoked later at runtime. In addition to that, telling `$translateProvider` to use the language key 'en_US', adds the language key as request parameter to the given loader string. So, the example above actually requests `foo/bar.json?lang=en_US`.
 
@@ -30,7 +30,7 @@ $translateProvider.registerLoader({
     prefix: 'locale-',
     suffix: '.json'
 });
-$translateProvider.uses('en_US');
+$translateProvider.preferredLanguage('en_US');
 ```
 This will load `locale-en_US.json`. And again, since there isn't any translation data available yet, it'll load as soon as possible automatically.
 
@@ -79,7 +79,7 @@ $translateProvider.registerLoader({
     'suffix': '.json'
 });
 
-$translateProvider.uses('de_DE');
+$translateProvider.preferredLanguage('de_DE');
 ```
 Now **ngTranslate** notices that there is an existing translation table for 'de_DE'. It doesn't have to load any other localization file until somebody says so.
 
