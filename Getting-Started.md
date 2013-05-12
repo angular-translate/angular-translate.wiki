@@ -32,6 +32,21 @@ there are two registered translations, <code>HEADLINE_TEXT</code> and <code>SOME
 
 **[&rarr; View Plunker](http://plnkr.co/edit/xk1ya8)**
 
+#### Namespacing support
+Since version `0.7.0` you're also able to use translation tables with namespaces. This could be pretty useful when having a complex organization of translations.
+
+```js
+ // register translation table
+ $translateProvider.translations({
+    'component1': {
+       'HEADLINE_TEXT':'Hey Guys, this is a headline!'
+    },
+    'component2': {
+       'SOME_TEXT': 'A text anywhere in the app.'
+    }
+ });
+```
+
 ### Using $translate service
 
 <code>ngTranslate</code> provides several ways to translate certain contents of
