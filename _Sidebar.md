@@ -26,6 +26,9 @@
   * [[Registering asynchronous loaders|Asynchronous-loading#registering-asynchronous-loaders]]
   * [[Loading asynchronously without autoload|Asynchronous-loading#loading-asynchronously-without-autoload]]
 
+**Error Handling**
+  * [[Defining custom handler for missing translations|Error-Handling#defining-custom-handler-for-missing-translations]]
+
 **Misc**
 * [[Demos]]
 * [[Contributing]]
