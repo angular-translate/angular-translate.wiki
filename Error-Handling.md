@@ -9,3 +9,5 @@ $translateProvider.missingTranslationHandler(function (translationId) {
 ```
 
 When not registering a handler, `ngTranslate` uses `$log` service to log a warning message in the console.
+
+**[&rarr; View Plunker](http://plnkr.co/edit/TelWah)**
