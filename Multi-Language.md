@@ -7,7 +7,7 @@ key as first parameter, where as the translation table is passed as second param
 
 Here is an example:
 
-````
+```js
 angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($translateProvider) {
   // register german translation table
   $translateProvider.translations('de_DE', {
@@ -18,12 +18,12 @@ angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($trans
     'GREETING': 'Hello World!'
   });
 }]);
-````
+```
 
 Since you've now registered more then one translation table, <code>ngTranslate</code>
 has to know which one to use. This is where <code>preferredLanguage(langKey)</code> comes in.
 
-````
+```js
 angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($translateProvider) {
   // register german translation table
   $translateProvider.translations('de_DE', {
@@ -36,13 +36,13 @@ angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($trans
   // which language to use?
   $translateProvider.preferredLanguage('de_DE');
 }]);
-````
+```
 
 To switch the language at runtime, <code>$translate</code> service has a method
 <code>uses()</code> to set the language. So, saying we have a <code>ng-click</code>
 event, which calls a function on our current scope, it could look like this:
 
-````
+```js
 angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($translate, $scope) {
 
   $scope.toggleLanguage = function () {
@@ -50,11 +50,53 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
   };
 
 }]);
-````
+```
 **[&rarr; View Plunker](http://plnkr.co/edit/MQtVIH)**
+
 ### Let your app remember the language
 
 You maybe want your app to remember the choosed language over cross http requests.
-Therefore <code>$translateProvider</code> provides a method <code>rememberLanguage(boolVal)</code>.
-Just set it to <code>true</code> or <code>false</code> in <code>config()</code> phrase
-to use a provided cookie store.
+Therefore <code>$translateProvider</code> provides a few methods to use different kind of storages. The following storages are already built in:
+
+* localStorage
+* cookieStorage
+
+#### useCookieStorage()
+
+If you want to use the cookieStorage to store the language over cross http requests, simply use `useCookieStorage()` on `$translateProvider` like so:
+
+```js
+$translateProvider.useCookieStorage();
+```
+
+`useCookieStorage()` is actually a shortcut method for `useStorage()` which could be used to create a custom storage service. Once you've told `ngTranslate` to use cookieStorage, it'll internally use the provided `$translateCookieStorage` service. But you don't really have to care about.
+
+#### useLocalStorage()
+
+Same as `useCookieStorage()` except that it tells `ngTranslate` to use `$translateLocalStorage`. If no localStorage is available it'll fallback to cookieStorage.
+
+Usage:
+
+```js
+$translateProvider.useLocalStorage();
+```
+
+#### useStorage()
+If both, localStorage and cookieStorage don't fit to your needs you can simply build your own service and use that instead. All you have to do is to make sure that your custom storage service provides a `get()` and a `set()` method.
+
+```js
+app.config(function ($translateProvider) {
+    $translateProvider.useStorage('myCustomService');
+});
+
+app.factory('myCustomService', function ($http, dep2, dep3) {
+    return {
+        set: function (name, value) {
+          // do something with $http to set value
+        },
+        get: function (name) {
+          // do something with $http to get value
+        }
+    };
+});
+```
