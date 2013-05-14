@@ -27,7 +27,7 @@ For development as well as production use.
 If you want to get the source, you can watch right here on GitHub, use Git to clone the
 whole repository.
 ````
-$ git clone git://github.com/PascalPrecht/ng-translate.git
+$ git clone git://github.com/PascalPrecht/angular-translate.git
 ````
 You now have a full clone of the repository and do with the code what ever the fuck
 you want.
