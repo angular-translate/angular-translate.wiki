@@ -20,7 +20,7 @@ angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($trans
 }]);
 ```
 
-Since you've now registered more then one translation table, <code>ngTranslate</code>
+Since you've now registered more then one translation table, <code>angular-translate</code>
 has to know which one to use. This is where <code>preferredLanguage(langKey)</code> comes in.
 
 ```js
@@ -69,11 +69,11 @@ If you want to use the cookieStorage to store the language over cross http reque
 $translateProvider.useCookieStorage();
 ```
 
-`useCookieStorage()` is actually a shortcut method for `useStorage()` which could be used to create a custom storage service. Once you've told `ngTranslate` to use cookieStorage, it'll internally use the provided `$translateCookieStorage` service. But you don't really have to care about.
+`useCookieStorage()` is actually a shortcut method for `useStorage()` which could be used to create a custom storage service. Once you've told `angular-translate` to use cookieStorage, it'll internally use the provided `$translateCookieStorage` service. But you don't really have to care about.
 
 #### useLocalStorage()
 
-Same as `useCookieStorage()` except that it tells `ngTranslate` to use `$translateLocalStorage`. If no localStorage is available it'll fallback to cookieStorage.
+Same as `useCookieStorage()` except that it tells `angular-translate` to use `$translateLocalStorage`. If no localStorage is available it'll fallback to cookieStorage.
 
 Usage:
 
