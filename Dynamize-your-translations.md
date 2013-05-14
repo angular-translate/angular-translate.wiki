@@ -9,7 +9,7 @@ dynamic values. This is fairly simple. Just use string interpolation directive o
 place where you want to have a dynamic value to be passed in.
 
 ```js
-angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($translateProvider) {
+angular.module('myApp', ['pascalprecht.translate'], ['$translateProvider', function ($translateProvider) {
 
   $translateProvider.translations({
     'ANOTHER_TEXT': 'I had {{value}} beers.'
