@@ -1,7 +1,7 @@
 To get started, simply inject <code>angular-translate</code> as dependency into your module.
 This gives you access to all components <code>angular-translate</code> comes with.
 ```js
-var app = angular.module('myApp', ['ngTranslate']);
+var app = angular.module('myApp', ['pascalprecht.translate']);
 ```
 
 ### Configuring $translateProvider
@@ -16,7 +16,7 @@ Just inject it in your module configuration and make use of the <code>translatio
 method.
 
 ```js
-angular.module('myApp', ['ngTranslate'], ['$translateProvider', function ($translateProvider) {
+angular.module('myApp', ['pascalprecht.translate'], ['$translateProvider', function ($translateProvider) {
 
   // register translation table
   $translateProvider.translations({
