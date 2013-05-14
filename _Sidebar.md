@@ -30,8 +30,8 @@
   * [[Defining custom handler for missing translations|Error-Handling#defining-custom-handler-for-missing-translations]]
 
 **Migration Guide**
-  * [[From 0.6.0 to 0.7.0|Migration-Guide#from-0.6.0-to-0.7.0]]
-  * [[From 0.7.x to 0.8.0|Migration-Guide#from-0.7.x-to-0.8.0]]
+  * [[From 0.6.0 to 0.7.0|Migration-Guide#from-060-to-070]]
+  * [[From 0.7.x to 0.8.0|Migration-Guide#from-07x-to-080]]
 
 **Misc**
 * [[Demos]]
