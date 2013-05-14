@@ -1,6 +1,6 @@
 ### Installing dependencies
 
-These tools are used during the development of <code>ngTranslate</code>, so you should
+These tools are used during the development of <code>angular-translate</code>, so you should
 consider install them on your machine to make sure things work properly.
 
 Please install the following tools:
@@ -12,7 +12,7 @@ Please install the following tools:
 
 ### Installing via Bower
 
-You can install a <code>ngTranslate</code> package very easily using Bower. After
+You can install a <code>angular-translate</code> package very easily using Bower. After
 installing Bower on your machine, simply run:
 ````
 $ bower install PascalPrecht/bower-angular-translate
@@ -34,7 +34,7 @@ you want.
 
 ### Running provided unit tests
 
-Of course, <code>ngTranslate</code> comes with a full featured testsuite which just waits
+Of course, <code>angular-translate</code> comes with a full featured testsuite which just waits
 for you to run them. This is where the Karma testrunner comes in. Navigate to the
 folder you cloned the project in and simply run:
 ````
@@ -47,11 +47,11 @@ request. Thanks.
 ### Building from source
 
 Since all tests passed successfully you can now build a development as well as a production
-version of the code, just like you get from the bower package. <code>ngTranslate</code>
+version of the code, just like you get from the bower package. <code>angular-translate</code>
 provides a <code>Gruntfile.js</code> files which contains configured tasks you can
 run with <code>grunt</code>.
 
-To get a build of <code>ngTranslate</code> simply run:
+To get a build of <code>angular-translate</code> simply run:
 ````
 $ grunt build
 ````
