@@ -4,7 +4,7 @@ dynamic data? Say you want to display a notification message with a text like
 'You've received _n_ mails', where _n_ is a placeholder for a dynamic value which
 could be any number?
 
-Well, <code>ngTranslate</code> got you covered. First, you have to teach your translations
+Well, <code>angular-translate</code> got you covered. First, you have to teach your translations
 dynamic values. This is fairly simple. Just use string interpolation directive on the
 place where you want to have a dynamic value to be passed in.
 
@@ -37,7 +37,7 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
 
 }]);
 ```
-And as you might guessed, there are [plenty cases to test](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L86-L142).
+And as you might guessed, there are [plenty cases to test](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L86-L142).
 
 **[&rarr; View Plunker](http://plnkr.co/edit/RpRcP3)**
 
@@ -85,7 +85,7 @@ And then pass it as expression through the filter
 
 **[&rarr; View Plunker](http://plnkr.co/edit/PB6Dwi)**
 
-[Read the testsuite](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L373-L448) for more special cases.
+[Read the testsuite](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L373-L448) for more special cases.
 
 ### Using translate directives 'values' attribute
 
@@ -100,6 +100,6 @@ or a interpolation directive.
 <p translate="ANOTHER_TEXT" values="{{translationData}}"></p>
 ```
 This, of course, works with all kind of ways you can use the directive. Check out
-the [tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L714-L830) for more information.
+the [tests](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L714-L830) for more information.
 
 **[&rarr; View Plunker](http://plnkr.co/edit/Um6c0E)**
