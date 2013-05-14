@@ -1,17 +1,17 @@
-Okay, different translations for different languages is pretty cool. But it's even better if you're able to load translations asynchronously right? *ngTranslate* supports asynchronous and lazy loading of translation data since version `0.6.0`. And it works like a charm.
+Okay, different translations for different languages is pretty cool. But it's even better if you're able to load translations asynchronously right? `angular-translate` supports asynchronous and lazy loading of translation data since version `0.6.0`. And it works like a charm.
 
 ### Registering asynchronous loaders
-**ngTranslate** provides a pretty clever way to tell $translate service to load data asynchronously. To load your data from a server you have to register an asynchronous loader, which gets invoked later at runtime when it's needed. There are three possible ways to register a loader via `$translateProvider.registerLoader()`.
+`angular-translate` provides a pretty clever way to tell $translate service to load data asynchronously. To load your data from a server you have to register an asynchronous loader, which gets invoked later at runtime when it's needed. There are three possible ways to register a loader via `$translateProvider.registerLoader()`.
 
 #### Register loader via URL string
-This is possibly the simplest way of loading translation data asynchronously. All you have to do, is to register a valid endpoint which later gets requested by **ngTranslate**. Here's an example:
+This is possibly the simplest way of loading translation data asynchronously. All you have to do, is to register a valid endpoint which later gets requested by `angular-translate`. Here's an example:
 ```js
 $translateProvider.registerLoader('foo/bar.json');
 $translateProvider.preferredLanguage('en_US');
 ```
-So, what happens here? **ngTranslate** transforms the registered loader (which is actually just a string), to a real loader function which can be invoked later at runtime. In addition to that, telling `$translateProvider` to use the language key 'en_US', adds the language key as request parameter to the given loader string. So, the example above actually requests `foo/bar.json?lang=en_US`.
+So, what happens here? `angular-translate` transforms the registered loader (which is actually just a string), to a real loader function which can be invoked later at runtime. In addition to that, telling `$translateProvider` to use the language key 'en_US', adds the language key as request parameter to the given loader string. So, the example above actually requests `foo/bar.json?lang=en_US`.
 
-**ngTranslate** also notices that there isn't any translation data available at startup and will invoke the loader automatically as soon as possible.
+`angular-translate` also notices that there isn't any translation data available at startup and will invoke the loader automatically as soon as possible.
 
 #### Register loader as static files
 In case you haven't just a URL which expects a `lang` parameter to return a JSON that contains your translations, but several localization files which match a specific pattern, you can register a loader which describes the pattern of your localization files.
@@ -66,7 +66,7 @@ You also have to make sure, that your loader function returns a promise. It shou
 **[&rarr; View Plunker](http://plnkr.co/edit/n6MEMU)**
 
 ### Loading asynchronously without autoload
-And of course, you're able to combine the registration of asynchronous loaders with simply registering translations. Let's say you have an app, where one language is already available and others should be loaded lazy, once they're needed. Simply register your translation, your asynchronous loader and tell **ngTranslate** which language to use:
+And of course, you're able to combine the registration of asynchronous loaders with simply registering translations. Let's say you have an app, where one language is already available and others should be loaded lazy, once they're needed. Simply register your translation, your asynchronous loader and tell `angular-translate`which language to use:
 
 ```js
 $translateProvider.translations('de_DE', {
@@ -81,7 +81,7 @@ $translateProvider.registerLoader({
 
 $translateProvider.preferredLanguage('de_DE');
 ```
-Now **ngTranslate** notices that there is an existing translation table for 'de_DE'. It doesn't have to load any other localization file until somebody says so.
+Now `angular-translate` notices that there is an existing translation table for 'de_DE'. It doesn't have to load any other localization file until somebody says so.
 
 You can combine `translations()` with `registerLoader()` with all possible signatures.
 
