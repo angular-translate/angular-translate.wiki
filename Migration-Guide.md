@@ -12,3 +12,7 @@ They'll take care of the rest. [[More information|Multi-Language#let-your-app-re
 #### Use $translateProvider#preferredLanguage() instead of $translateProvider#uses()
 
 See [[#29|https://github.com/PascalPrecht/ng-translate/pull/29]]
+
+### From 0.7.x to 0.8.0
+
+#### Module name changed from 'ngTranslate' to 'pascalprecht.translate'
