@@ -1,12 +1,12 @@
-To get started, simply inject <code>ngTranslate</code> as dependency into your module.
-This gives you access to all components <code>ngTranslate</code> comes with.
+To get started, simply inject <code>angular-translate</code> as dependency into your module.
+This gives you access to all components <code>angular-translate</code> comes with.
 ```js
 var app = angular.module('myApp', ['ngTranslate']);
 ```
 
 ### Configuring $translateProvider
 
-<code>ngTranslate</code> comes with a <code>$translateProvider</code> you can use to 
+<code>angular-translate</code> comes with a <code>$translateProvider</code> you can use to 
 configure the i18n handling in your app at <code>config()</code> phase. 
 <code>$translateProvider</code> is used to teach your app different languages and e.g.
 tell your app which language to use etc.
@@ -49,7 +49,7 @@ Since version `0.7.0` you're also able to use translation tables with namespaces
 
 ### Using $translate service
 
-<code>ngTranslate</code> provides several ways to translate certain contents of
+<code>angular-translate</code> provides several ways to translate certain contents of
 your app. One way is to use the provided <code>$translate</code> service directly.
 You actually wouldn't use this approach, because you don't want to bind your apps
 controllers and services too hard to your translated content. But just to show that
@@ -64,7 +64,7 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
 
 }]);
 ```
-This service in actually beeing used module-wide in <code>ngTranslate</code> to
+This service in actually beeing used module-wide in <code>angular-translate</code> to
 translate translation id's. If you want to know what behavior you can expect from
 <code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L40-L60).
 
@@ -74,7 +74,7 @@ translate translation id's. If you want to know what behavior you can expect fro
 
 Most of the time you want to translate contents at view layer, since this is the place
 where your contents are. This decouples the translate logic from your controllers and
-services. <code>ngTranslate</code> comes with a **filter** and a **directive** to
+services. <code>angular-translate</code> comes with a **filter** and a **directive** to
 translate your contents.
 
 You make use of <code>translateFilter</code> as follows:
@@ -91,7 +91,7 @@ which shows you how <code>translateFilter</code> behaves in certain cases.
 
 Using <code>translateFilter</code> is great, but using <code>translateDirective</code> is better.
 It turned out that having too many filters in a view sets up too many watch expressions,
-which is why <code>ngTranslate</code> also provides a directive to translate your 
+which is why <code>angular-translate</code> also provides a directive to translate your 
 contents in view layer.
 
 You can use <code>translateDirective</code> in many different ways, here is one possible
