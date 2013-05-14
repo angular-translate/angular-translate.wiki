@@ -66,7 +66,7 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
 ```
 This service in actually beeing used module-wide in <code>angular-translate</code> to
 translate translation id's. If you want to know what behavior you can expect from
-<code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L40-L60).
+<code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L40-L60).
 
 **[&rarr; View Plunker](http://plnkr.co/edit/D68BxJ)**
 
@@ -82,7 +82,7 @@ You make use of <code>translateFilter</code> as follows:
 <h1>{{'HEADLINE_TEXT' | translate}}</h1>
 <p>{{'SOME_TEXT' | translate}}</p>
 ```
-Pretty easy ha? And again, there is a [testsuite](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L310-L326) 
+Pretty easy ha? And again, there is a [testsuite](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L310-L326) 
 which shows you how <code>translateFilter</code> behaves in certain cases.
 
 **[&rarr; View Plunker](http://plnkr.co/edit/UUEmtf)**
@@ -105,6 +105,6 @@ You can also pass translation id's as attribute values:
 <h1 translate="HEADLINE_TEXT"></h1>
 <p translate="SOME_TEXT"></p>
 ```
-And there is [so much more possible](https://github.com/PascalPrecht/ng-translate/blob/master/test/unit/translateSpec.js#L450-L831)!
+And there is [so much more possible](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L450-L831)!
 
 **[&rarr; View Plunker](http://plnkr.co/edit/6of2GK)**
