@@ -6,3 +6,5 @@ also interesting:
 - [angular-l10n by @4vanger](https://github.com/4vanger/angular-l10n)
 - [ng-translate by @StephanHoyer](https://github.com/stephanhoyer/ng-translate)
 - [angularjs-i18n by @zeflasher](https://github.com/zeflasher/angularjs-i18n)
+
+Choose the one fitting best to your needs!
