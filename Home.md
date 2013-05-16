@@ -3,4 +3,5 @@
 
 Please use the **navigation on the right**
 
-There's also a [[Migration Guide]]
+_If you have any idea on making angular-translate better, I'd love to get a pull request from you!_
+
