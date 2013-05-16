@@ -27,6 +27,7 @@
   * [[Loading asynchronously without autoload|Asynchronous-loading#loading-asynchronously-without-autoload]]
 
 **Error Handling**
+  * [[Using built-in log handler for missing translations|Error-Handling#using-built-in-log-handler-for-missing-translations]]
   * [[Defining custom handler for missing translations|Error-Handling#defining-custom-handler-for-missing-translations]]
 
 **Migration Guide**
