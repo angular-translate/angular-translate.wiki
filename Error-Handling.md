@@ -1,13 +1,32 @@
-### Defining custom handler for missing translations
-
-Since `0.7.0` `angular-translate` provides a method to define a custom handler which gets executed if a translation is missing.
+### Using built-in log handler for missing translations
+Since `0.8.1` `angular-translate` comes with a built-in handler which logs warnings into console
+if you try to translate a translation id which doesn't exist. To use this handler,
+all you have to do is to call `useMissingTranslationHandlerLog()` on `$translateProvider`:
 
 ```js
-$translateProvider.missingTranslationHandler(function (translationId) {
-// do something with translationId
-});
+$translateProvider.useMissingTranslationHandlerLog();
 ```
 
-When not registering a handler, `angular-translate` uses `$log` service to log a warning message in the console.
+### Defining custom handler for missing translations
 
-**[&rarr; View Plunker](http://plnkr.co/edit/TelWah)**
+Of course you want to be able to use your own custom handler. Besides `useMissingTranslationHandlerLog()`
+there's another method called `useMissingTranslationHandler()` which expects the name
+of a factory which returns your custom handler. So how does that look like?
+
+```js
+var app = angular.module('myApp', ['pascalprecht.translate'], function ($translateProvider) {
+  // tell angular-translate to use your custom handler
+  $translateProvider.useMissingTranslationHandler('myCustomHandlerFactory');
+});
+
+// define custom handler
+app.factory('myCustomHandlerFactory', function (dep1, dep2) {
+  // has to return a function which gets a tranlation id
+  return function (translationID) {
+    // do something with dep1 and dep2
+  };
+});
+
+```
+
+So you're able to extend `angular-translate`'s functionality by yourself!
