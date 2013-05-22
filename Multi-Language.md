@@ -65,9 +65,9 @@ There are some [extensions](Extensions) you can use, to make this possible. You 
 
 If you want to use the cookieStorage to store the language over cross http requests, simply install the cookie storage extension via bower:
 
-````
+```
 $ bower install angular-translate-storage-cookie
-````
+```
 
 and use `useCookieStorage()` on `$translateProvider` like so:
 
@@ -81,9 +81,9 @@ $translateProvider.useCookieStorage();
 
 Same as `useCookieStorage()` except that it tells `angular-translate` to use `$translateLocalStorage`. If no localStorage is available it'll fallback to cookieStorage. Which also means, you have to install the local storage extension for `angular-translate` like so:
 
-````
+```
 $ bower install angular-translate-storage-local
-````
+```
 
 Usage:
 
