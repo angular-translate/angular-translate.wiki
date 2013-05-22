@@ -6,9 +6,9 @@ Okay, different translations for different languages is pretty cool. But it's ev
 #### Using extension: $translateUrlLoader
 This is possibly the simplest way of loading translation data asynchronously. All you have to do, is to install the `angular-translate-loader-url` extension via bower
 
-````
+```js
 $ bower install angular-translate-loader-url
-````
+```
 
 and register a valid endpoint which later gets requested by `angular-translate`. Here's an example:
 
@@ -16,6 +16,7 @@ and register a valid endpoint which later gets requested by `angular-translate`.
 $translateProvider.useUrlLoader('foo/bar.json');
 $translateProvider.preferredLanguage('en_US');
 ```
+
 So, what happens here? `angular-translate` uses the extension to transform the given string, to a real loader function which can be invoked later at runtime. In addition to that, telling `$translateProvider` to use the language key 'en_US', adds the language key as request parameter to the given loader string. So, the example above actually requests `foo/bar.json?lang=en_US`.
 
 `angular-translate` also notices that there isn't any translation data available at startup and will invoke the loader automatically as soon as possible.
@@ -25,9 +26,9 @@ In case you haven't just a URL which expects a `lang` parameter to return a JSON
 
 First you have to install the extension via bower:
 
-````
+```js
 $ bower install angular-translate-loader-static-files
-````
+```
 
 To specify a pattern, the following information is required:
 
@@ -43,6 +44,7 @@ $translateProvider.useStaticFilesLoader({
 });
 $translateProvider.preferredLanguage('en_US');
 ```
+
 This will load `locale-en_US.json`. And again, since there isn't any translation data available yet, it'll load as soon as possible automatically.
 
 To lazy load another translation file at runtime, simply invoke `$translate.uses()` with a specific language key.
