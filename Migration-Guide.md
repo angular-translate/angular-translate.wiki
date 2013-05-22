@@ -17,7 +17,7 @@ See [[#29|https://github.com/PascalPrecht/ng-translate/pull/29]]
 
 #### Module name changed from 'ngTranslate' to 'pascalprecht.translate'
 
-### Fromt 0.8.x to 0.9.0
+### From 0.8.x to 0.9.0
 
 #### Introducing Extensions
 
