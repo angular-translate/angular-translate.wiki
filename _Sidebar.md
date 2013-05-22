@@ -30,6 +30,12 @@
   * [[Using built-in log handler for missing translations|Error-Handling#using-built-in-log-handler-for-missing-translations]]
   * [[Defining custom handler for missing translations|Error-Handling#defining-custom-handler-for-missing-translations]]
 
+**Extensions**
+  * [Async loader: Url](https://github.com/PascalPrecht/angular-translate-loader-url)
+  * [Async loader: Static-files](https://github.com/PascalPrecht/angular-translate-loader-static-files)
+  * [Storage: Cookie](https://github.com/PascalPrecht/angular-translate-storage-cookie)
+  * [Storage: LocalStorage](https://github.com/PascalPrecht/angular-translate-storage-local)
+
 **Migration Guide**
   * [[From 0.6.0 to 0.7.0|Migration-Guide#from-060-to-070]]
   * [[From 0.7.x to 0.8.0|Migration-Guide#from-07x-to-080]]
