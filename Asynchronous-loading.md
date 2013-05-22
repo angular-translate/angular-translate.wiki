@@ -8,7 +8,7 @@ This is possibly the simplest way of loading translation data asynchronously. Al
 
 ````
 $ bower install angular-translate-loader-url
-`````
+````
 
 and register a valid endpoint which later gets requested by `angular-translate`. Here's an example:
 ```js
