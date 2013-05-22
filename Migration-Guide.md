@@ -16,3 +16,28 @@ See [[#29|https://github.com/PascalPrecht/ng-translate/pull/29]]
 ### From 0.7.x to 0.8.0
 
 #### Module name changed from 'ngTranslate' to 'pascalprecht.translate'
+
+### Fromt 0.8.x to 0.9.0
+
+#### Introducing Extensions
+
+`angular-translate` now uses extensions to get some work done. There are extensions for:
+
+* Url loader
+* static-files loader
+* cookie storage
+* local storage
+
+**Attention!** `$translateProvider.registerLoader()` is no longer supported!
+
+Also see: 
+* Using Storages - https://github.com/PascalPrecht/angular-translate/wiki/Multi-Language#let-your-app-remember-the-language
+* Async loading - https://github.com/PascalPrecht/angular-translate/wiki/Asynchronous-loading#registering-asynchronous-loaders
+
+Repos:
+
+* https://github.com/PascalPrecht/angular-translate-loader-static-files
+* https://github.com/PascalPrecht/angular-translate-loader-url
+* https://github.com/PascalPrecht/angular-translate-storage-local
+* https://github.com/PascalPrecht/angular-translate-storage-cookie
+
