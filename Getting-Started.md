@@ -105,6 +105,6 @@ You can also pass translation id's as attribute values:
 <h1 translate="HEADLINE_TEXT"></h1>
 <p translate="SOME_TEXT"></p>
 ```
-And there is [so much more possible](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L450-L831)!
+And there is [so much more possible](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateDirectiveSpec.js)!
 
 **[&rarr; View Plunker](http://plnkr.co/edit/6of2GK)**
