@@ -1,7 +1,12 @@
-### Using built-in log handler for missing translations
-Since `0.8.1` `angular-translate` comes with a built-in handler which logs warnings into console
-if you try to translate a translation id which doesn't exist. To use this handler,
-all you have to do is to call `useMissingTranslationHandlerLog()` on `$translateProvider`:
+### Using log handler extension for missing translations
+There is an extension for `angular-translate` which logs warnings into console
+if you try to translate a translation id which doesn't exist. Install the extension via:
+
+````
+$ bower install angular-translate-handler-log
+````
+
+To use this handler, all you have to do is to call `useMissingTranslationHandlerLog()` on `$translateProvider`:
 
 ```js
 $translateProvider.useMissingTranslationHandlerLog();
