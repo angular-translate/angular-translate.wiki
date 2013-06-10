@@ -98,6 +98,8 @@ or a interpolation directive.
 <p translate="ANOTHER_TEXT" values="{ value: 10}"></p>
 // or
 <p translate="ANOTHER_TEXT" values="{{translationData}}"></p>
+// or
+<p translate="ANOTHER_TEXT" values="{ value: '{{myObject.valueInObject}}'}"></p>
 ```
 This, of course, works with all kind of ways you can use the directive. Check out
 the [tests](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L714-L830) for more information.
