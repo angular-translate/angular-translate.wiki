@@ -7,7 +7,7 @@ Please install the following tools:
 
 - [Grunt](http://gruntjs.com)
 - [Karma Testrunner](http://karma-runner.github.com/0.8/index.html)
-- [Bower](https://github.com/twitter/bower)
+- [Bower](http://bower.io/)
 
 
 ### Installing via Bower
