@@ -1,3 +1,5 @@
+## ATTENTION: This Wiki is probably out of date! Please read the online docs!
+
 ### Hi there, great to have you here!
 ![Awesome wiki is awesome.](https://raw.github.com/PascalPrecht/slides/master/mastering-angularjs-directives/img/i-like-that.gif)
 
