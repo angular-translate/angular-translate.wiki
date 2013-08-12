@@ -87,19 +87,19 @@ And then pass it as expression through the filter
 
 [Read the testsuite](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L373-L448) for more special cases.
 
-### Using translate directives 'values' attribute
+### Using translate directives 'translate-values' attribute
 
 You can make the same possible with <code>translateDirective</code> all you have to do
-is to combine the directive with a <code>values</code> attribute. The <code>values</code>
+is to combine the directive with a <code>values</code> attribute. The <code>translate-values</code>
 attribute expects the same kind of values as the filter. A object literal as string,
 or a interpolation directive.
 
 ```html
-<p translate="ANOTHER_TEXT" values="{ value: 10}"></p>
+<p translate="ANOTHER_TEXT" translate-values="{ value: 10}"></p>
 // or
-<p translate="ANOTHER_TEXT" values="{{translationData}}"></p>
+<p translate="ANOTHER_TEXT" translate-values="{{translationData}}"></p>
 // or
-<p translate="ANOTHER_TEXT" values="{ value: '{{myObject.valueInObject}}'}"></p>
+<p translate="ANOTHER_TEXT" translate-values="{ value: '{{myObject.valueInObject}}'}"></p>
 ```
 This, of course, works with all kind of ways you can use the directive. Check out
 the [tests](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L714-L830) for more information.
