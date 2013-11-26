@@ -82,7 +82,7 @@ You make use of <code>translateFilter</code> as follows:
 <h1>{{'HEADLINE_TEXT' | translate}}</h1>
 <p>{{'SOME_TEXT' | translate}}</p>
 ```
-Pretty easy ha? And again, there is a [testsuite](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L310-L326) 
+Pretty easy ha? And again, there is a [testsuite](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/filter/translate.spec.js) 
 which shows you how <code>translateFilter</code> behaves in certain cases.
 
 **[&rarr; View Plunker](http://plnkr.co/edit/UUEmtf)**
