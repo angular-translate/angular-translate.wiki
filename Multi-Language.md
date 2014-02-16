@@ -39,14 +39,14 @@ angular.module('myApp', ['pasalprecht.translate'], ['$translateProvider', functi
 ```
 
 To switch the language at runtime, <code>$translate</code> service has a method
-<code>uses()</code> to set the language. So, saying we have a <code>ng-click</code>
+<code>use()</code> to set the language. So, saying we have a <code>ng-click</code>
 event, which calls a function on our current scope, it could look like this:
 
 ```js
 angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($translate, $scope) {
 
   $scope.toggleLanguage = function () {
-    $translate.uses(($translate.uses() === 'en_EN') ? 'de_DE' : 'en_EN');
+    $translate.use(($translate.use() === 'en_EN') ? 'de_DE' : 'en_EN');
   };
 
 }]);
