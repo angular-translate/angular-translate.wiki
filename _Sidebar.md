@@ -31,10 +31,10 @@
   * [[Defining custom handler for missing translations|Error-Handling#defining-custom-handler-for-missing-translations]]
 
 **Extensions**
-  * [Async loader: Url](https://github.com/PascalPrecht/angular-translate-loader-url)
-  * [Async loader: Static-files](https://github.com/PascalPrecht/angular-translate-loader-static-files)
-  * [Storage: Cookie](https://github.com/PascalPrecht/angular-translate-storage-cookie)
-  * [Storage: LocalStorage](https://github.com/PascalPrecht/angular-translate-storage-local)
+  * [Async loader: Url](https://github.com/angular-translate/bower-angular-translate-loader-url)
+  * [Async loader: Static-files](https://github.com/angular-translate/bower-angular-translate-loader-static-files)
+  * [Storage: Cookie](https://github.com/angular-translate/bower-angular-translate-storage-cookie)
+  * [Storage: LocalStorage](https://github.com/angular-translate/bower-angular-translate-storage-local)
 
 **Migration Guide**
   * [[From 0.6.0 to 0.7.0|Migration-Guide#from-060-to-070]]
