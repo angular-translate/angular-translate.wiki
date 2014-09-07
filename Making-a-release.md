@@ -4,7 +4,7 @@
 * Checkout master branch
 * Merge to specific/latest commit of canary
 * Ensure property `version` of package files `bower.json` and `package.json` are correct (next version)
-* Run `grunt build`
+* Run `grunt build` and `grunt changelog`
 * Check all files has been generated:
  * in `dist/` should exist both `angular-translate.js` and minified `angular-translate.min.js`
  * in `dist/angular-translate-{…}/` should exist several sub modules
