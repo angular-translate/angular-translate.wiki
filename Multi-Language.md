@@ -24,7 +24,7 @@ Since you've now registered more then one translation table, <code>angular-trans
 has to know which one to use. This is where <code>preferredLanguage(langKey)</code> comes in.
 
 ```js
-angular.module('myApp', ['pasalprecht.translate'], ['$translateProvider', function ($translateProvider) {
+angular.module('myApp', ['pascalprecht.translate'], ['$translateProvider', function ($translateProvider) {
   // register german translation table
   $translateProvider.translations('de_DE', {
     'GREETING': 'Hallo Welt!'
