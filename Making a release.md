@@ -2,34 +2,59 @@
 
 # Making a release 
 
-## Working on the source
-* Checkout master branch
-* Merge to specific/latest commit of canary
-* Ensure property `version` of package files `bower.json` and `package.json` are correct (next version)
-* Run `grunt build` and `grunt changelog`
-* Check all files has been generated:
- * in `dist/` should exist both `angular-translate.js` and minified `angular-translate.min.js`
- * in `dist/angular-translate-{…}/` should exist several sub modules
- * the `CHANGELOG.md` should have been updated
-* Make a commit of this changes calling `Release 1.2.3`
-* Push it :shipit: 
+The following steps describe the release flow for angular-translate, including the source and also the website and online docs. It's required that your local structure for all angular-translate modules and extensions look something like this (you might have a `angular-translate-project` folder for that):
 
-## Propagate new release
-### Git Tag / GitHub Release
-A GitHub release is basically a git tag, but with optional description and download option.
-* Either create a tag by Git (on this master `v1.2.3`)
-* Or (recommended): [Create a release](https://github.com/angular-translate/angular-translate/releases) and copy/paste the latest changelog additions into it.
+```sh
+- angular-translate
+- bower-angular-translate
+- bower-angular-translate-handler-log
+- bower-angular-translate-interpolation-messageformat
+- bower-angular-translate-loader-partial
+- bower-angular-translate-loader-static-files
+- bower-angular-translate-loader-url
+- bower-angular-translate-storage-cookie
+- bower-angular-translate-storage-local
+- docs
+```
 
-This ensures bower will find the new release.
+The actual angular-translate project sits right next to all it's bower packages as well as the `docs` repository.
 
-## Sub modules
-Each release contains several additional modules, i.e. `dist/angular-translate-handler-log/angular-translate-handler-log.(min.)js`. For each of them the corresponding repository have to be updated
-* Copy the new files
-* If there are changes:
- * Update the version of the package itself.
- * Check the required `angular-translate` dependency pattern: Is this correct?
- * Commit the changes
- * Create a new tag / release.
+### Release steps
+
+- Make sure to get the latest and greatest from `canary` branch (`git pull <origin> canary`)
+- Checkout `master` branch (`git checkout master`)
+- Merge latest and greatest from `canary` (`git merge canary`)
+- Update `package.json` and `bower.json` version number (Number depends on incoming changes)
+- Run `grunt build` (This will create packages for `bower` repositories)
+- Run `grunt changelog:<last-tag>` (this will update `CHANGELOG.md` accordingly)
+- If everything looks fine, add existing changes and make a release commit (`git add . ; git commit -m "chore(*): releases <version number>`)
+- Create a tag (`git tag <version number>`)
+- Push the releases incl. tags (`git push <origin> master --tags`)
+- Update bower packages with the following steps (for each package):
+  - `cp -rf dist/angular-translate*.js ../bower-angular-translate/`
+  - `cp -rf dist/angular-translate-handler-log/angular-translate-handler-log*js ../bower-angular-translate-handler-log/`
+  - etc.
+  - Update bower packages with new releases (that for each package):
+    - `cd bower-angular-translate-[package]`
+    - updates `bower.json`
+    - `git add .`
+    - `git commit`
+    - `git tag <version number>`
+    - `git push --tags <origin> master
+ 
+### Updating the website
+
+- Go into angular-translate project `cd path/to/angular-translate`
+- Run site generation script `./generate_site.sh` (creates a `site` folder with website)
+- Remove everything what's inside `docs/` repository
+- Copy `site` contents to `docs` (`cp -rf site/* ../docs/`)
+- Copy everything what's inside `docs/docs/en/*` to root (`cp -rf docs/en/* .`)
+- Force add everything (`git add -A`)
+- Commit changes (`git commit -m "updates docs"`)
+- Force push changes (`git push -f <origin> gh-pages`)
+
+**BOOM that's it**
+
 
 ### NPM Registry
 The new generated release must be published via `npm publish`. Ensure this is made with the correct version!
