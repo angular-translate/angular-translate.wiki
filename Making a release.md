@@ -49,6 +49,7 @@ The actual angular-translate project sits right next to all it's bower packages 
 - Remove everything what's inside `docs/` repository
 - Copy `site` contents to `docs` (`cp -rf site/* ../docs/`)
 - Copy everything what's inside `docs/docs/en/*` to root (`cp -rf docs/en/* .`)
+- Copy each language to root level (`cp -rf docs/en .`, `cp -rf docs/fr .` ...)
 - Force add everything (`git add -A`)
 - Commit changes (`git commit -m "updates docs"`)
 - Force push changes (`git push -f <origin> gh-pages`)
