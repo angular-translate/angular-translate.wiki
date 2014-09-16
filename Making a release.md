@@ -2,7 +2,7 @@
 
 # Making a release 
 
-The following steps describe the release flow for angular-translate, including the source and also the website and online docs. It's required that your local structure for all angular-translate modules and extensions look something like this (you might have a `angular-translate-project` folder for that):
+The following steps describe the release flow for _angular-translate_, including the source and also the website and online docs. It's required that your local structure for all angular-translate modules and extensions look something like this (you might have a `angular-translate-project` folder for that):
 
 ```sh
 - angular-translate
@@ -24,10 +24,10 @@ The actual angular-translate project sits right next to all it's bower packages 
 - Make sure to get the latest and greatest from `canary` branch (`git pull <origin> canary`)
 - Checkout `master` branch (`git checkout master`)
 - Merge latest and greatest from `canary` (`git merge canary`)
-- Update `package.json` and `bower.json` version number (Number depends on incoming changes)
+- Update `package.json` and `bower.json` version number (version/release depends on incoming changes)
 - Run `grunt build` (This will create packages for `bower` repositories)
 - Run `grunt changelog:<last-tag>` (this will update `CHANGELOG.md` accordingly)
-- If everything looks fine, add existing changes and make a release commit (`git add . ; git commit -m "chore(*): releases <version number>`)
+- If everything looks fine, add existing changes and make a release commit (`git add . ; git commit -m "chore(*): release <version number>`)
 - Create a tag (`git tag <version number>`)
 - Push the releases incl. tags (`git push <origin> master --tags`)
 - Update bower packages with the following steps (for each package):
