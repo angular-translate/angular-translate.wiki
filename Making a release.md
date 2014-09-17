@@ -24,7 +24,7 @@ The actual angular-translate project sits right next to all it's bower packages 
 - Make sure to get the latest and greatest from `canary` branch (`git pull <origin> canary`)
 - Checkout `master` branch (`git checkout master`)
 - Merge latest and greatest from `canary` (`git merge canary`)
-- Update `package.json` and `bower.json` version number (version/release depends on incoming changes)
+- Check version number of `package.json` and `bower.json` (version/release depends on incoming changes)
 - Run `grunt build` (This will create packages for `bower` repositories)
 - Run `grunt changelog:<last-tag>` (this will update `CHANGELOG.md` accordingly)
 - If everything looks fine, add existing changes and make a release commit (`git add . ; git commit -m "chore(*): release <version number>`)
@@ -41,7 +41,7 @@ The actual angular-translate project sits right next to all it's bower packages 
     - `git commit`
     - `git tag <version number>`
     - `git push --tags <origin> master
- 
+- Optionally: update the version in `package.json` and `bower.json` to the next candidate (mostly next minor)
 ### Updating the website
 
 - Go into angular-translate project `cd path/to/angular-translate`
