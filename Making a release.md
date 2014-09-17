@@ -41,7 +41,7 @@ The actual angular-translate project sits right next to all it's bower packages 
     - `git commit`
     - `git tag <version number>`
     - `git push --tags <origin> master
-- Optionally: update the version in `package.json` and `bower.json` to the next candidate (mostly next minor)
+- Optionally: in `canary`, update the version in `package.json` and `bower.json` to the next candidate (mostly next minor)
 ### Updating the website
 
 - Go into angular-translate project `cd path/to/angular-translate`
