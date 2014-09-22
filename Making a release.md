@@ -36,7 +36,7 @@ The actual angular-translate project sits right next to all it's bower packages 
   - etc.
   - Update bower packages with new releases (that for each package):
     - `cd bower-angular-translate-[package]`
-    - updates `bower.json`
+    - updates `bower.json` (both version and dependencies)
     - `git add .`
     - `git commit`
     - `git tag <version number>`
