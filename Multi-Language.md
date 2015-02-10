@@ -61,6 +61,13 @@ There are some [extensions](Extensions) you can use, to make this possible. You 
 * localStorage
 * cookieStorage
 
+#### Requirement
+You need to include angular-cookies.min.js file in your HTML and also you need to add 'ngCookies' as dependency.
+
+```js
+var module = angular.module('AppService', ['pascalprecht.translate','ngCookies']);
+```
+
 #### useCookieStorage()
 
 If you want to use the cookieStorage to store the language over cross http requests, simply install the cookie storage extension via bower:
