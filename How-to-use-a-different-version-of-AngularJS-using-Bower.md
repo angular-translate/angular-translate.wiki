@@ -36,8 +36,8 @@ Let's say you are using a plugin which requires `angular#~1.2.26` and you are wa
 }
 ``` 
 
-Voilà! Everytime Bower have to resolve a dependency named `angular`, it will resolve *[sic!]* it to `~1.3.0`.
+Voilà! Everytime Bower has to resolve a dependency named `angular`, it will resolve *[sic!]* to `~1.3.0`.
 
-The same applies to downgrading a version. Because it is could be a version range, you are able to target specific pre-releases for testing purpose, too. 
+The same applies to downgrading a version. Because it could be a version range, you are able to target specific pre-releases for testing purpose, too. 
 
 And speaking of AngularJS, you should not forget all the other related resources like *angular-cookies*, *angular-route* or *angular-mocks* (and more).
