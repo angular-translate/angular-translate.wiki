@@ -66,7 +66,7 @@ angular.module('myApp').controller('Ctrl', ['$translate', '$scope', function ($t
 ```
 This service in actually beeing used module-wide in <code>angular-translate</code> to
 translate translation id's. If you want to know what behavior you can expect from
-<code>$translate</code> in specific cases, check out the [related tests](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L40-L60).
+<code>$translate</code> in specific cases, check out the [related tests](https://github.com/angular-translate/angular-translate/blob/master/test/unit/service/translate.spec.js).
 
 **[&rarr; View Plunker](http://plnkr.co/edit/D68BxJ)**
 
