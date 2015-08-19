@@ -48,7 +48,7 @@ just need a way to pass dynamic values through the filter to make it available a
 hash for the service.
 
 To achieve this, there is a specific syntax required, because filters in angular are
-currently not able to have named parameters. So there are to ways to pass values through
+currently not able to have named parameters. So there are two ways to pass values through
 <code>translateFilter</code>.
 
 The first way is to pass an object literal as string, which gets then passed by <code>translateFilter</code>
