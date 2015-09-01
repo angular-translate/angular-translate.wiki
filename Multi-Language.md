@@ -99,7 +99,7 @@ $translateProvider.useLocalStorage();
 ```
 
 #### useStorage()
-If both, localStorage and cookieStorage don't fit to your needs you can simply build your own service and use that instead. All you have to do is to make sure that your custom storage service provides a `get()` , `put()` and a `set()` method.
+If both, localStorage and cookieStorage don't fit to your needs you can simply build your own service and use that instead. All you have to do is to make sure that your custom storage service provides a `get()` and a `put()` method.
 
 ```js
 app.config(function ($translateProvider) {
@@ -108,9 +108,6 @@ app.config(function ($translateProvider) {
 
 app.factory('myCustomService', function ($http, dep2, dep3) {
     return {
-        set: function (name, value) {
-          // do something with $http to set value
-        },
         put: function (name, value) {
           // do something with $http to put value
         },
