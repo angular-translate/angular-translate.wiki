@@ -52,7 +52,7 @@ To lazy load another translation file at runtime, simply invoke `$translate.uses
 **[&rarr; View Plunker](http://plnkr.co/edit/Hw4iMz)**
 
 #### Using custom loader service
-If non of the above possibilities fit to your needs, you can register an asynchronous loader as a factory function. Just declare a new service on your module and tell `$translateProvider` to use this one as an asynchronous loader.
+If none of the above possibilities fit to your needs, you can register an asynchronous loader as a factory function. Just declare a new service on your module and tell `$translateProvider` to use this one as an asynchronous loader.
 
 The factory function has to return a function, which expects an object where at least the language key property exists. With this architecture you're as free as possible and have the full control of how your asynchronous loader should behave. Here is an example:
 
