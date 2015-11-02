@@ -100,7 +100,10 @@ or a interpolation directive.
 <p translate="ANOTHER_TEXT" translate-values="{{translationData}}"></p>
 // or
 <p translate="ANOTHER_TEXT" translate-values="{ value: '{{myObject.valueInObject}}'}"></p>
+// This last example is problematic if myObject.valueInObject contains an apostrophe, so use with caution.
 ```
+
+
 This, of course, works with all kind of ways you can use the directive. Check out
 the [tests](https://github.com/PascalPrecht/angular-translate/blob/master/test/unit/translateSpec.js#L714-L830) for more information.
 
