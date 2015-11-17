@@ -29,7 +29,7 @@ whole repository.
 ````
 $ git clone git://github.com/PascalPrecht/angular-translate.git
 ````
-You now have a full clone of the repository and do with the code what ever the fuck
+You now have a full clone of the repository and do with the code what ever
 you want.
 
 ### Running provided unit tests
