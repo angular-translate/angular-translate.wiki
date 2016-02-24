@@ -49,7 +49,7 @@ This will load `locale-en_US.json`. And again, since there isn't any translation
 
 To lazy load another translation file at runtime, simply invoke `$translate.uses()` with a specific language key.
 
-**[&rarr; View Plunker](http://plnkr.co/edit/Hw4iMz)**
+**[&rarr; View Plunker](http://plnkr.co/edit/eDmwPNk8K7A7vb3Wt3Ng)**
 
 #### Using custom loader service
 If none of the above possibilities fit to your needs, you can register an asynchronous loader as a factory function. Just declare a new service on your module and tell `$translateProvider` to use this one as an asynchronous loader.
